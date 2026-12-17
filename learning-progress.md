@@ -11,7 +11,7 @@
 
 | Module | Theory | Practical | Evidence | Status |
 |---|---|---|---|---|
-| 01 Linux Fundamentals | Pending | Pending | Pending | In Progress |
+| 01 Linux Fundamentals | Pending | Pending | Completed | Completed |
 | 02 Basic Commands | Pending | Pending | Pending | Not Started |
 | 03 File Management | Pending | Pending | Pending | Not Started |
 | 04 Text Processing | Pending | Pending | Pending | Not Started |
